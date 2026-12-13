@@ -170,11 +170,15 @@ a {
 /* Hero Section */
 .hero-section {
   position: relative;
-  min-height: 90vh;
+  min-height: 92vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #064e3b;
+  background: linear-gradient(135deg, rgba(6, 78, 59, 0.80) 0%, rgba(4, 47, 36, 0.86) 100%), 
+              url('https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   color: #fff;
   padding: 140px 32px 100px;
   text-align: center;
