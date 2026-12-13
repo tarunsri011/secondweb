@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixelonics — Build Smart. Operate Secure. Scale Fast.</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css?v=2.2" />
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="assets/logo.svg" alt="Pixelonics" style="height: 36px; width: auto;" />
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link active">Home</a>
+      <div class="nav-item-dropdown">
+        <a href="services.html" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+        <div class="services-dropdown-menu">
+          <a href="services.html#indoor" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=150&q=80" alt="Indoor Spatial" /></div>
+            <div class="dropdown-service-title">Indoor Spatial Intelligence</div>
+          </a>
+          <a href="services.html#cloud" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=150&q=80" alt="Cloud" /></div>
+            <div class="dropdown-service-title">Cloud Solutions</div>
+          </a>
+          <a href="services.html#monitoring" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=150&q=80" alt="Monitoring" /></div>
+            <div class="dropdown-service-title">Monitoring & Ticketing</div>
+          </a>
+          <a href="services.html#agile" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=150&q=80" alt="Agile" /></div>
+            <div class="dropdown-service-title">Agile Delivery Framework</div>
+          </a>
+          <a href="services.html#security" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=150&q=80" alt="Security" /></div>
+            <div class="dropdown-service-title">Security & Compliance</div>
+          </a>
+        </div>
+      </div>
+      <a href="index.html#about" class="nav-link">About Us</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="index.html#contact" class="nav-cta">Get in Touch</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Build Smart. Operate Secure. <span>Scale Fast.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Prioritize agility, control, and scale. Pixelonics delivers specialized IT solutions across indoor navigation, cloud, agile delivery, monitoring systems, and compliance.
+      </p>
+      <div class="hero-actions">
+        <a href="services.html" class="btn-primary">Explore Our Solutions</a>
+        <a href="contact.html" class="btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HP-Style Sliding Services Carousel Section -->
+  <section id="services" class="carousel-section" style="padding: 90px 32px; max-width: 1300px; margin: 0 auto;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 30px;">
+      <div>
+        <div class="section-tag">Services</div>
+        <h2 class="section-heading" style="margin-bottom: 0;">Services Overview</h2>
+      </div>
+    </div>
+
+    <!-- Lenovo Style Slider Container -->
+    <div class="lenovo-slider-container" style="background: #f8f6f8; border-radius: 32px; padding: clamp(30px, 4vw, 60px); position: relative; box-shadow: 0 10px 40px rgba(0,0,0,0.04); overflow: hidden;">
+      
+      <!-- Slides Track -->
+      <div class="lenovo-slides-track" style="display: flex; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); width: 100%;">
+        
+        <!-- Slide 1 -->
+        <div class="lenovo-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="lenovo-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Spatial Intelligence</div>
+            <h3 style="font-size: clamp(28px, 3.8vw, 48px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Indoor Spatial Intelligence Solutions</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 32px;">Continuous map updates, GeoJSON structuring, venue graphic asset integration, and GIS standardization for precise indoor navigation.</p>
+            <a href="services.html#indoor" class="btn-primary" style="display: inline-flex; background: #064e3b; color: #fff; padding: 14px 32px; border-radius: 999px; font-weight: 600; text-decoration: none;">View Details →</a>
+          </div>
+          <div class="lenovo-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Indoor Spatial Intelligence" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="lenovo-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="lenovo-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Cloud Architecture</div>
+            <h3 style="font-size: clamp(28px, 3.8vw, 48px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Cloud Solutions</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 32px;">AWS infrastructure services and Microsoft Azure enterprise cloud migration and high-availability architecture.</p>
+            <a href="services.html#cloud" class="btn-primary" style="display: inline-flex; background: #064e3b; color: #fff; padding: 14px 32px; border-radius: 999px; font-weight: 600; text-decoration: none;">View Details →</a>
+          </div>
+          <div class="lenovo-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&q=80" alt="Cloud Solutions" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="lenovo-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="lenovo-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Observability</div>
+            <h3 style="font-size: clamp(28px, 3.8vw, 48px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Monitoring & Ticketing Solutions</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 32px;">Splunk real-time integration, agile JIRA workflow management, and ServiceNOW ticketing automation.</p>
+            <a href="services.html#monitoring" class="btn-primary" style="display: inline-flex; background: #064e3b; color: #fff; padding: 14px 32px; border-radius: 999px; font-weight: 600; text-decoration: none;">View Details →</a>
+          </div>
+          <div class="lenovo-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Monitoring & Ticketing" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="lenovo-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="lenovo-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Agile Delivery</div>
+            <h3 style="font-size: clamp(28px, 3.8vw, 48px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Agile Delivery Framework</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 32px;">Incremental project planning, sprint execution, daily standups, and retrospective engineering.</p>
+            <a href="services.html#agile" class="btn-primary" style="display: inline-flex; background: #064e3b; color: #fff; padding: 14px 32px; border-radius: 999px; font-weight: 600; text-decoration: none;">View Details →</a>
+          </div>
+          <div class="lenovo-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="Agile Delivery" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="lenovo-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="lenovo-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Security</div>
+            <h3 style="font-size: clamp(28px, 3.8vw, 48px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Security & Compliance Benefits</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 32px;">Scalable secure cloud architecture, end-to-end encryption compliance, and native snapshot recovery.</p>
+            <a href="services.html#security" class="btn-primary" style="display: inline-flex; background: #064e3b; color: #fff; padding: 14px 32px; border-radius: 999px; font-weight: 600; text-decoration: none;">View Details →</a>
+          </div>
+          <div class="lenovo-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80" alt="Security & Compliance" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls Footer (Lenovo CES Style Progress & Arrows) -->
+      <div class="lenovo-slider-footer" style="display: flex; align-items: center; justify-content: space-between; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.08);">
+        <div style="display: flex; gap: 12px;">
+          <button class="lenovo-prev-btn" aria-label="Previous slide" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cbd5e1; background: #fff; color: #064e3b; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease;">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <button class="lenovo-next-btn" aria-label="Next slide" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cbd5e1; background: #fff; color: #064e3b; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease;">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div style="flex: 1; max-width: 500px; margin: 0 40px; height: 4px; background: #e2e8f0; border-radius: 2px; overflow: hidden;">
+          <div class="lenovo-progress-bar" style="width: 20%; height: 100%; background: #059669; transition: width 0.4s ease;"></div>
+        </div>
+
+        <div class="lenovo-slide-counter" style="font-size: 14px; font-weight: 600; color: #4b5563;">
+          <span class="current-slide">1</span> / <span class="total-slides">5</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- What Makes Us Different (Why Us Slideshow) -->
+  <section id="why-us" class="carousel-section" style="padding: 90px 32px; max-width: 1300px; margin: 0 auto; background: #fafafa;">
+    <div style="margin-bottom: 30px;">
+      <div class="section-tag">What Makes Us Different</div>
+      <h2 class="section-heading" style="margin-bottom: 0;">We simplify operations, so you can focus on what matters</h2>
+    </div>
+
+    <!-- Why Us Slider Container -->
+    <div class="why-us-slider-container" style="background: #ffffff; border-radius: 32px; padding: clamp(30px, 4vw, 60px); position: relative; box-shadow: 0 10px 40px rgba(0,0,0,0.04); overflow: hidden;">
+      
+      <!-- Slides Track -->
+      <div class="why-us-slides-track" style="display: flex; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); width: 100%;">
+        
+        <!-- Operation 1: Process Ownership -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Operational Excellence</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Process Ownership</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">We take full ownership of non-core but critical IT functions, allowing your internal teams to focus entirely on core product growth and market innovation.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Process Ownership" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Operation 2: Cost-Efficient Delivery -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Financial Optimization</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Cost-Efficient Delivery</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">Reduce operational overheads and infrastructure costs without compromising quality through optimized engineering pipelines.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80" alt="Cost-Efficient Delivery" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Operation 3: No Hiring Headaches -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Talent & Velocity</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">No Hiring Headaches</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">Avoid long recruitment cycles and onboarding friction — get immediate access to a ready, skilled multi-disciplinary technical team.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="No Hiring Headaches" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Operation 4: Secure & Compliant -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Enterprise Security</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Secure & Compliant</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">Your systems stay protected with industry-leading cloud security benchmarks, end-to-end encryption, and zero-trust perimeters.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80" alt="Secure & Compliant" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Operation 5: Future-Ready & Scalable -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Enterprise Growth</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Future-Ready & Scalable</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">Services grow dynamically with your business expansion — ensuring seamless operational continuity and effortless scaling.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Future-Ready & Scalable" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+        <!-- Operation 6: Corporate-Grade Expertise -->
+        <div class="why-us-slide" style="min-width: 100%; display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 50px; align-items: center;">
+          <div class="why-us-slide-content">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #059669; margin-bottom: 12px;">Veteran Leadership</div>
+            <h3 style="font-size: clamp(26px, 3.5vw, 44px); font-weight: 800; color: #062e1e; line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.03em;">Corporate-Grade Expertise</h3>
+            <p style="font-size: clamp(14px, 1.3vw, 16px); color: #4b5563; line-height: 1.6; margin-bottom: 24px;">Run by professionals with years of hands-on experience in complex, high-stakes enterprise environments.</p>
+          </div>
+          <div class="why-us-slide-img" style="border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80" alt="Corporate-Grade Expertise" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls Footer -->
+      <div class="why-us-slider-footer" style="display: flex; align-items: center; justify-content: space-between; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.08);">
+        <div style="display: flex; gap: 12px;">
+          <button class="why-us-prev-btn" aria-label="Previous operation" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cbd5e1; background: #fff; color: #064e3b; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease;">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <button class="why-us-next-btn" aria-label="Next operation" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cbd5e1; background: #fff; color: #064e3b; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease;">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div style="flex: 1; max-width: 500px; margin: 0 40px; height: 4px; background: #e2e8f0; border-radius: 2px; overflow: hidden;">
+          <div class="why-us-progress-bar" style="width: 16.66%; height: 100%; background: #059669; transition: width 0.4s ease;"></div>
+        </div>
+
+        <div style="font-size: 14px; font-weight: 600; color: #4b5563;">
+          <span class="why-us-current-slide">1</span> / <span class="why-us-total-slides">6</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section-container">
+    <div class="section-tag">Pixelonics</div>
+    <h2 class="section-heading">About Us</h2>
+    <p style="color: var(--text-muted); font-size: 17px; line-height: 1.7; max-width: 850px;">
+      We’re a technology partner obsessed with operational precision and scalable systems. From optimizing indoor navigation maps to orchestrating enterprise-grade cloud infrastructures and agile workflows, we deliver modular IT solutions engineered for real-world performance, not just presentations.
+    </p>
+  </section>
+
+  <!-- Join Us Section -->
+  <section id="join" class="section-container" style="background: var(--bg-tint); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="section-tag">Join Us</div>
+    <h2 class="section-heading">Build Your Career With Us</h2>
+    <p style="color: var(--text-muted); font-size: 16.5px; line-height: 1.6; max-width: 750px; margin-bottom: 24px;">
+      Are you passionate about cloud infrastructure, GIS data, or enterprise agile delivery? Join our growing team at Groen Pixelonics Tech Solutions LLP.
+    </p>
+    <a href="contact.html" class="btn-primary" style="display: inline-block; background: var(--primary-green); color: #fff; text-decoration: none;">Get in Touch</a>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="section-container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-tag">Contact Us</div>
+        <h2 class="section-heading">Have a Question? We're Here to Help.</h2>
+        <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 28px;">
+          Contact with us at your convenience.
+        </p>
+        <div style="font-size: 14.5px; line-height: 1.8; color: #374151;">
+          <strong style="color: var(--primary-green); font-size: 16px;">Address:</strong><br />
+          Pixelonics Tech Solutions<br />
+          Reg.: Groen Pixelonics Tech Solutions LLP<br />
+          New No 442/37, Old No 602/37, Ground Floor, Gemini Parson Manour, Annasalai, Chennai – 600 006<br /><br />
+          <strong style="color: var(--primary-green); font-size: 16px;">Email:</strong> <a href="mailto:Info@pixelonics.com" style="text-decoration: underline; color: var(--emerald-accent);">Info@pixelonics.com</a><br /><br />
+          <strong style="color: var(--primary-green); font-size: 16px;">Connect Us:</strong> <a href="https://www.linkedin.com/company/pixelonics-tech/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: var(--emerald-accent);">LinkedIn Page</a>
+        </div>
+      </div>
+
+      <div class="contact-form-box">
+        <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 20px; color: var(--text-main);">Write Us a Message</h3>
+        <div id="contact-success" style="display: none; padding: 20px; background: rgba(5, 150, 105, 0.1); border-radius: 12px; color: var(--emerald-accent); font-weight: 600; margin-bottom: 20px;">
+          Thank you! Your message has been sent successfully. We will get back to you shortly.
+        </div>
+        <form id="contact-form-element">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" required placeholder="John Doe" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" required placeholder="john@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea required placeholder="Write us a message..."></textarea>
+          </div>
+          <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px;">
+            By submitting this form, you agree to our Privacy Policy.
+          </div>
+          <button type="submit" class="nav-cta" style="width: 100%; border: none; cursor: pointer; padding: 14px; font-size: 15px; justify-content: center;">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Pixelonics Tech Solutions</h4>
+        <p style="margin-bottom: 16px;">
+          "Pixelonics" is a brand name of Groen Pixelonics Tech Solutions LLP, a registered entity in India. All services, content, and operations under the name “Pixelonics” are owned and managed by Groen Pixelonics Tech Solutions LLP.
+        </p>
+        <p>© 2025 Groen Pixelonics Tech Solutions LLP. All Rights Reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="differentiators.html">Why Us</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/company/pixelonics-tech/" target="_blank" rel="noopener noreferrer">LinkedIn Page</a></li>
+          <li><a href="mailto:Info@pixelonics.com">Info@pixelonics.com</a></li>
+          <li><a href="contact.html">Chennai Office</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Build Smart. Operate Secure. Scale Fast.</span>
+      <span>Intelligence Designed To Evolve</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2.1"></script>
+</body>
+</html>

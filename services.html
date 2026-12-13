@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixelonics — Services</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css?v=2.2" />
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="assets/logo.svg" alt="Pixelonics" style="height: 36px; width: auto;" />
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-item-dropdown">
+        <a href="services.html" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+        <div class="services-dropdown-menu">
+          <a href="services.html#indoor" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=150&q=80" alt="Indoor Spatial" /></div>
+            <div class="dropdown-service-title">Indoor Spatial Intelligence</div>
+          </a>
+          <a href="services.html#cloud" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=150&q=80" alt="Cloud" /></div>
+            <div class="dropdown-service-title">Cloud Solutions</div>
+          </a>
+          <a href="services.html#monitoring" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=150&q=80" alt="Monitoring" /></div>
+            <div class="dropdown-service-title">Monitoring & Ticketing</div>
+          </a>
+          <a href="services.html#agile" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=150&q=80" alt="Agile" /></div>
+            <div class="dropdown-service-title">Agile Delivery Framework</div>
+          </a>
+          <a href="services.html#security" class="dropdown-service-item">
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=150&q=80" alt="Security" /></div>
+            <div class="dropdown-service-title">Security & Compliance</div>
+          </a>
+        </div>
+      </div>
+      <a href="differentiators.html" class="nav-link">Why Us</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Get in Touch</a>
+  </header>
+
+  <!-- Services Content Section -->
+  <main class="page-content">
+    <div class="section-tag">Services</div>
+    <h1 class="section-heading" style="margin-bottom: 12px;">Specialized IT Solutions</h1>
+    <p style="color: var(--text-muted); font-size: 16px; max-width: 700px; margin-bottom: 32px;">
+      Explore our comprehensive suite of engineered solutions designed for operational precision, cloud scalability, and zero-trust security.
+    </p>
+
+    <!-- Service Tabs -->
+    <div class="service-tabs-nav">
+      <button class="service-tab-btn active" data-tab="indoor">Indoor Spatial Intelligence</button>
+      <button class="service-tab-btn" data-tab="cloud">Cloud Solutions</button>
+      <button class="service-tab-btn" data-tab="monitoring">Monitoring & Ticketing</button>
+      <button class="service-tab-btn" data-tab="agile">Agile Delivery</button>
+      <button class="service-tab-btn" data-tab="security">Security & Compliance</button>
+    </div>
+
+    <!-- Service Card Details Container -->
+    <div class="service-detail-card">
+      <h2 id="service-title" class="service-detail-title">Indoor Spatial Intelligence Solutions</h2>
+      <div id="service-grid" class="sub-services-grid">
+        <div class="sub-service-box">
+          <div class="sub-service-img">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Indoor Wayfinding Map Maintenance" />
+          </div>
+          <h4>Indoor Wayfinding Map Maintenance</h4>
+          <p>Continuous updates, verification, and maintenance of digital indoor maps for precise navigation.</p>
+        </div>
+        <div class="sub-service-box">
+          <div class="sub-service-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="GeoJSON Data Processing & Management" />
+          </div>
+          <h4>GeoJSON Data Processing & Management</h4>
+          <p>Structuring, converting, and optimizing spatial vector data for seamless rendering and querying.</p>
+        </div>
+        <div class="sub-service-box">
+          <div class="sub-service-img">
+            <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=600&q=80" alt="Venue Graphic Asset Integration" />
+          </div>
+          <h4>Venue Graphic Asset Integration & Maintenance</h4>
+          <p>Integrating floor plans, POIs, and custom graphical assets into spatial applications.</p>
+        </div>
+        <div class="sub-service-box">
+          <div class="sub-service-img">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=600&q=80" alt="GIS Data Conversion" />
+          </div>
+          <h4>GIS Data Conversion & Format Standardization</h4>
+          <p>Standardizing disparate geospatial formats into production-ready spatial intelligence pipelines.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Official Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Pixelonics Tech Solutions</h4>
+        <p style="margin-bottom: 16px;">
+          "Pixelonics" is a brand name of Groen Pixelonics Tech Solutions LLP, a registered entity in India. All services, content, and operations under the name “Pixelonics” are owned and managed by Groen Pixelonics Tech Solutions LLP.
+        </p>
+        <p>© 2025 Groen Pixelonics Tech Solutions LLP. All Rights Reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="differentiators.html">Why Us</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/company/pixelonics-tech/" target="_blank" rel="noopener noreferrer">LinkedIn Page</a></li>
+          <li><a href="mailto:Info@pixelonics.com">Info@pixelonics.com</a></li>
+          <li><a href="contact.html">Chennai Office</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Build Smart. Operate Secure. Scale Fast.</span>
+      <span>Intelligence Designed To Evolve</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2.2"></script>
+</body>
+</html>
