@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css?v=2.6" />
+  <link rel="stylesheet" href="styles.css?v=2.7" />
 </head>
 <body>
 
@@ -59,7 +59,8 @@
         Reach out to Groen Pixelonics Tech Solutions LLP for enterprise cloud solutions, spatial intelligence, or agile delivery consultations.
       </p>
 
-      <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 24px; padding: 40px; box-shadow: var(--shadow-subtle);">
+      <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 28px; padding: 40px; box-shadow: var(--shadow-subtle);">
+        <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 24px; color: var(--primary-green);">Write Us a Message</h3>
         <form id="contact-form">
           <div class="form-group">
             <label>Your Name</label>
@@ -67,13 +68,16 @@
           </div>
           <div class="form-group">
             <label>Email Address</label>
-            <input type="email" required placeholder="john@company.com" />
+            <input type="email" required placeholder="john@example.com" />
           </div>
           <div class="form-group">
             <label>Message</label>
-            <textarea required rows="5" placeholder="Tell us about your project requirements..."></textarea>
+            <textarea required rows="5" placeholder="Write us a message..."></textarea>
           </div>
-          <button type="submit" class="nav-cta" style="width: 100%; border: none; cursor: pointer; padding: 14px; font-size: 15px;">Send Message</button>
+          <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px;">
+            By submitting this form, you agree to our Privacy Policy.
+          </div>
+          <button type="submit" class="nav-cta" style="width: 100%; border: none; cursor: pointer; padding: 14px; font-size: 15px; background: #059669; border-radius: 999px; color: #fff; font-weight: 600; display: flex; justify-content: center; align-items: center;">Send Message</button>
         </form>
         <div id="contact-success" style="display: none; text-align: center; padding: 40px 0;">
           <i class="fa-solid fa-circle-check" style="font-size: 48px; color: var(--emerald-accent); margin-bottom: 16px;"></i>
@@ -85,7 +89,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-grid">
+    <div class="footer-container">
       <div class="footer-col">
         <h4>Pixelonics Tech Solutions</h4>
         <p style="margin-bottom: 16px;">
@@ -118,6 +122,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=2.6"></script>
+  <script src="app.js?v=2.7"></script>
 </body>
 </html>
