@@ -9,25 +9,25 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2.6" />
 </head>
 <body>
 
   <header class="site-header">
     <a href="index.html" class="logo">
-      Pixelonics<span>.</span>
+      <img src="assets/logo.svg" alt="Pixelonics" style="height: 36px; width: auto;" />
     </a>
     <nav class="nav-links">
       <a href="index.html" class="nav-link">Home</a>
       <div class="nav-item-dropdown">
-        <a href="services.html" class="nav-link">What We Do <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+        <a href="services.html" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
         <div class="services-dropdown-menu">
           <a href="services.html#indoor" class="dropdown-service-item">
-            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=150&q=80" alt="Indoor Spatial" /></div>
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=150&q=80" alt="Indoor Spatial" /></div>
             <div class="dropdown-service-title">Indoor Spatial Intelligence</div>
           </a>
           <a href="services.html#cloud" class="dropdown-service-item">
-            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=150&q=80" alt="Cloud" /></div>
+            <div class="dropdown-service-thumb"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=150&q=80" alt="Cloud" /></div>
             <div class="dropdown-service-title">Cloud Solutions</div>
           </a>
           <a href="services.html#monitoring" class="dropdown-service-item">
@@ -60,20 +60,20 @@
       </p>
 
       <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 24px; padding: 40px; box-shadow: var(--shadow-subtle);">
-        <form id="contact-form" style="display: grid; gap: 20px;">
-          <div>
-            <label style="display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 8px;">Your Name</label>
-            <input type="text" required placeholder="John Doe" style="width: 100%; padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; font-family: inherit; font-size: 14px; outline: none;" />
+        <form id="contact-form">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" required placeholder="John Doe" />
           </div>
-          <div>
-            <label style="display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 8px;">Email Address</label>
-            <input type="email" required placeholder="john@company.com" style="width: 100%; padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; font-family: inherit; font-size: 14px; outline: none;" />
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" required placeholder="john@company.com" />
           </div>
-          <div>
-            <label style="display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 8px;">Message</label>
-            <textarea required rows="5" placeholder="Tell us about your project requirements..." style="width: 100%; padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; font-family: inherit; font-size: 14px; outline: none; resize: vertical;"></textarea>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea required rows="5" placeholder="Tell us about your project requirements..."></textarea>
           </div>
-          <button type="submit" class="nav-cta" style="border: none; cursor: pointer; padding: 14px; font-size: 15px;">Send Message</button>
+          <button type="submit" class="nav-cta" style="width: 100%; border: none; cursor: pointer; padding: 14px; font-size: 15px;">Send Message</button>
         </form>
         <div id="contact-success" style="display: none; text-align: center; padding: 40px 0;">
           <i class="fa-solid fa-circle-check" style="font-size: 48px; color: var(--emerald-accent); margin-bottom: 16px;"></i>
@@ -89,7 +89,7 @@
       <div class="footer-col">
         <h4>Pixelonics Tech Solutions</h4>
         <p style="margin-bottom: 16px;">
-          "Pixelonics" is brand name of Groen Pixelonics Tech Solutions LLP, a registered entity in India. All services, content, and operations under the name “Pixelonics” are owned and managed by Groen Pixelonics Tech Solutions LLP.
+          "Pixelonics" is a brand name of Groen Pixelonics Tech Solutions LLP, a registered entity in India. All services, content, and operations under the name “Pixelonics” are owned and managed by Groen Pixelonics Tech Solutions LLP.
         </p>
         <p>© 2025 Groen Pixelonics Tech Solutions LLP. All Rights Reserved.</p>
       </div>
@@ -118,6 +118,6 @@
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=2.6"></script>
 </body>
 </html>
